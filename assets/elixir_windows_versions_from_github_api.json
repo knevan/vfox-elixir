@@ -1,49 +1,5 @@
 [
     {
-        "id": 175382761,
-        "tag_name": "main-latest",
-        "target_commitish": "main",
-        "name": "main-latest",
-        "prerelease": false,
-        "published_at": "2024-09-17T07:21:04Z",
-        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/main-latest",
-        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/main-latest",
-        "assets": [
-            {
-                "name": "elixir-otp-26.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.exe"
-            },
-            {
-                "name": "elixir-otp-26.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.zip"
-            },
-            {
-                "name": "elixir-otp-27.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-27.exe"
-            },
-            {
-                "name": "elixir-otp-27.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-27.zip"
-            },
-            {
-                "name": "elixir-otp-28.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-28.exe"
-            },
-            {
-                "name": "elixir-otp-28.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-28.zip"
-            },
-            {
-                "name": "elixir-otp-29.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-29.exe"
-            },
-            {
-                "name": "elixir-otp-29.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-29.zip"
-            }
-        ]
-    },
-    {
         "id": 460403816,
         "tag_name": "v1.21-latest",
         "target_commitish": "main",
@@ -80,110 +36,38 @@
         ]
     },
     {
-        "id": 428316829,
-        "tag_name": "v1.20.5",
+        "id": 463557929,
+        "tag_name": "v1.21.0-rc.0",
         "target_commitish": "main",
-        "name": "v1.20.5",
-        "prerelease": false,
-        "published_at": "2026-10-29T19:51:12Z",
-        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.20.5",
-        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.20.5",
+        "name": "v1.21.0-rc.0",
+        "prerelease": true,
+        "published_at": "2026-11-30T15:38:42Z",
+        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.21.0-rc.0",
+        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.21.0-rc.0",
         "assets": [
             {
                 "name": "elixir-otp-27.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-27.exe"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-27.exe"
             },
             {
                 "name": "elixir-otp-27.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-27.zip"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-27.zip"
             },
             {
                 "name": "elixir-otp-28.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-28.exe"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-28.exe"
             },
             {
                 "name": "elixir-otp-28.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-28.zip"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-28.zip"
             },
             {
                 "name": "elixir-otp-29.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-29.exe"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-29.exe"
             },
             {
                 "name": "elixir-otp-29.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-29.zip"
-            }
-        ]
-    },
-    {
-        "id": 428339876,
-        "tag_name": "v1.19.7",
-        "target_commitish": "main",
-        "name": "v1.19.7",
-        "prerelease": false,
-        "published_at": "2026-10-29T20:20:12Z",
-        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.19.7",
-        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.19.7",
-        "assets": [
-            {
-                "name": "elixir-otp-26.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-26.exe"
-            },
-            {
-                "name": "elixir-otp-26.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-26.zip"
-            },
-            {
-                "name": "elixir-otp-27.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-27.exe"
-            },
-            {
-                "name": "elixir-otp-27.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-27.zip"
-            },
-            {
-                "name": "elixir-otp-28.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-28.exe"
-            },
-            {
-                "name": "elixir-otp-28.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-28.zip"
-            }
-        ]
-    },
-    {
-        "id": 428357424,
-        "tag_name": "v1.18.6",
-        "target_commitish": "main",
-        "name": "v1.18.6",
-        "prerelease": false,
-        "published_at": "2026-10-29T20:30:36Z",
-        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.18.6",
-        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.18.6",
-        "assets": [
-            {
-                "name": "elixir-otp-25.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-25.exe"
-            },
-            {
-                "name": "elixir-otp-25.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-25.zip"
-            },
-            {
-                "name": "elixir-otp-26.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-26.exe"
-            },
-            {
-                "name": "elixir-otp-26.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-26.zip"
-            },
-            {
-                "name": "elixir-otp-27.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-27.exe"
-            },
-            {
-                "name": "elixir-otp-27.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-27.zip"
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.21.0-rc.0/elixir-otp-29.zip"
             }
         ]
     },
@@ -292,6 +176,158 @@
             {
                 "name": "elixir-otp-27.zip",
                 "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18-latest/elixir-otp-27.zip"
+            }
+        ]
+    },
+    {
+        "id": 175382761,
+        "tag_name": "main-latest",
+        "target_commitish": "main",
+        "name": "main-latest",
+        "prerelease": false,
+        "published_at": "2024-09-17T07:21:04Z",
+        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/main-latest",
+        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/main-latest",
+        "assets": [
+            {
+                "name": "elixir-otp-26.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.exe"
+            },
+            {
+                "name": "elixir-otp-26.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.zip"
+            },
+            {
+                "name": "elixir-otp-27.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-27.exe"
+            },
+            {
+                "name": "elixir-otp-27.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-27.zip"
+            },
+            {
+                "name": "elixir-otp-28.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-28.exe"
+            },
+            {
+                "name": "elixir-otp-28.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-28.zip"
+            },
+            {
+                "name": "elixir-otp-29.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-29.exe"
+            },
+            {
+                "name": "elixir-otp-29.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-29.zip"
+            }
+        ]
+    },
+    {
+        "id": 428316829,
+        "tag_name": "v1.20.5",
+        "target_commitish": "main",
+        "name": "v1.20.5",
+        "prerelease": false,
+        "published_at": "2026-10-29T19:51:12Z",
+        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.20.5",
+        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.20.5",
+        "assets": [
+            {
+                "name": "elixir-otp-27.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-27.exe"
+            },
+            {
+                "name": "elixir-otp-27.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-27.zip"
+            },
+            {
+                "name": "elixir-otp-28.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-28.exe"
+            },
+            {
+                "name": "elixir-otp-28.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-28.zip"
+            },
+            {
+                "name": "elixir-otp-29.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-29.exe"
+            },
+            {
+                "name": "elixir-otp-29.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.20.5/elixir-otp-29.zip"
+            }
+        ]
+    },
+    {
+        "id": 428339876,
+        "tag_name": "v1.19.7",
+        "target_commitish": "main",
+        "name": "v1.19.7",
+        "prerelease": false,
+        "published_at": "2026-10-29T20:20:12Z",
+        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.19.7",
+        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.19.7",
+        "assets": [
+            {
+                "name": "elixir-otp-26.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-26.exe"
+            },
+            {
+                "name": "elixir-otp-26.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-26.zip"
+            },
+            {
+                "name": "elixir-otp-27.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-27.exe"
+            },
+            {
+                "name": "elixir-otp-27.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-27.zip"
+            },
+            {
+                "name": "elixir-otp-28.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-28.exe"
+            },
+            {
+                "name": "elixir-otp-28.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.19.7/elixir-otp-28.zip"
+            }
+        ]
+    },
+    {
+        "id": 428357424,
+        "tag_name": "v1.18.6",
+        "target_commitish": "main",
+        "name": "v1.18.6",
+        "prerelease": false,
+        "published_at": "2026-10-29T20:30:36Z",
+        "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/v1.18.6",
+        "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/v1.18.6",
+        "assets": [
+            {
+                "name": "elixir-otp-25.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-25.exe"
+            },
+            {
+                "name": "elixir-otp-25.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-25.zip"
+            },
+            {
+                "name": "elixir-otp-26.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-26.exe"
+            },
+            {
+                "name": "elixir-otp-26.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-26.zip"
+            },
+            {
+                "name": "elixir-otp-27.exe",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-27.exe"
+            },
+            {
+                "name": "elixir-otp-27.zip",
+                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/v1.18.6/elixir-otp-27.zip"
             }
         ]
     },
