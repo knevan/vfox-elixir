@@ -46,14 +46,6 @@
         "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/main-latest",
         "assets": [
             {
-                "name": "elixir-otp-26.exe",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.exe"
-            },
-            {
-                "name": "elixir-otp-26.zip",
-                "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-26.zip"
-            },
-            {
                 "name": "elixir-otp-27.exe",
                 "browser_download_url": "https://github.com/elixir-lang/elixir/releases/download/main-latest/elixir-otp-27.exe"
             },
