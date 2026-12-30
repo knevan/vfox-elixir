@@ -14,8 +14,8 @@
         "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/refs/tags/v1.21-latest",
         "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/refs/tags/v1.21-latest",
         "commit": {
-            "sha": "79c728e50bf5b8b1d14625430aa33b1f0d397234",
-            "url": "https://api.github.com/repos/elixir-lang/elixir/commits/79c728e50bf5b8b1d14625430aa33b1f0d397234"
+            "sha": "0c94dd92fede2d7b45d8eb49b06f03b33f424bb3",
+            "url": "https://api.github.com/repos/elixir-lang/elixir/commits/0c94dd92fede2d7b45d8eb49b06f03b33f424bb3"
         },
         "node_id": "MDM6UmVmMTIzNDcxNDpyZWZzL3RhZ3MvdjEuMjEtbGF0ZXN0"
     },
@@ -1994,8 +1994,8 @@
         "zipball_url": "https://api.github.com/repos/elixir-lang/elixir/zipball/refs/tags/main-latest",
         "tarball_url": "https://api.github.com/repos/elixir-lang/elixir/tarball/refs/tags/main-latest",
         "commit": {
-            "sha": "af3ff174bbc477e4c6d389285eefb923b031de5d",
-            "url": "https://api.github.com/repos/elixir-lang/elixir/commits/af3ff174bbc477e4c6d389285eefb923b031de5d"
+            "sha": "6459f250435cf156156fbc09abf4bfcaa13dc8a5",
+            "url": "https://api.github.com/repos/elixir-lang/elixir/commits/6459f250435cf156156fbc09abf4bfcaa13dc8a5"
         },
         "node_id": "MDM6UmVmMTIzNDcxNDpyZWZzL3RhZ3MvbWFpbi1sYXRlc3Q="
     }
